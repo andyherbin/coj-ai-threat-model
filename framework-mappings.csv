@@ -1,0 +1,14 @@
+id,scenario,owasp_llm_top10_2026,mitre_atlas,mitre_attack_ics,nist_ai_rmf,note
+I1,Fake invoice or bank change,LLM10 Improper Output Handling,,,MANAGE 1.3,Conventional fraud; the AI weakness is extracted fields flowing to payment unchecked
+I2,Hidden instructions in invoices,LLM01 Prompt Injection,AML.T0051.001 Indirect prompt injection,,MEASURE 2.7,Delivered through a document the AI ingests
+I3,Extraction errors,LLM07 Misinformation,,,MEASURE 2.7,Wrong output drives a wrong action
+C1,Doctored claim documents,LLM07 Misinformation; LLM01 if files carry hidden text,AML.T0051.001 if hidden text is used,,MANAGE 1.3,The AI repeats false input as fact
+C2,Biased fraud flags,Not covered,Not covered,,MEASURE 2.11,Fairness risk
+C3,Medical data exposure,LLM02 Sensitive Information Disclosure; LLM04 Supply Chain,AML.T0057 LLM Data Leakage,,GOVERN 6.1,Vendor-side risk
+C4,Translation errors,LLM07 Misinformation,,,MAP 3.4,
+P1,Gaming the AI check,Not covered,Model evasion (concept),,MEASURE 2.5,Adversary learns the model's blind spots
+P2,Rubber-stamp review,LLM07 Misinformation,,,MEASURE 2.5,Automation bias
+P3,Uneven treatment,Not covered,Not covered,,GOVERN 4.2,Equity risk
+X1,Copilot oversharing,LLM02 Sensitive Information Disclosure; LLM03 Excessive Agency,AML.T0057 LLM Data Leakage,,MAP 4.1,Permissions problem made worse by AI search
+CI-MLCOA,Critical infrastructure: opportunistic attack on an exposed controller,,,T0883 Internet Accessible Device; T0866 Exploitation of Remote Services; T0849 Masquerading; T0836 Modify Parameter,,AI-generated scripts posing as monitoring tools (advisory AA26-231A)
+CI-MDCOA,Critical infrastructure: pre-positioned state actor moves from IT to OT in a crisis,,,T0886 Remote Services; T0831 Manipulation of Control; T0827 Loss of Control,,Pattern described in advisory AA24-038A (Volt Typhoon)
