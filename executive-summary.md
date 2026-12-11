@@ -4,7 +4,7 @@
 
 ## Bottom line
 
-Jacksonville's AI use is growing faster than its public AI rules. The near-term risk is not exotic: AI is quietly speeding up the workflows where money moves and sensitive records live. One rule would cover most of the exposure: **AI never moves money, denies a benefit or exposes medical data without a named person approving.**
+Jacksonville's AI use is growing faster than its public AI rules. The near-term risk: AI is speeding up the workflows where money moves and sensitive records live. One rule would cover most of the exposure: **AI never moves money, denies a benefit or exposes medical data without a named person approving.**
 
 ## Top risks
 
